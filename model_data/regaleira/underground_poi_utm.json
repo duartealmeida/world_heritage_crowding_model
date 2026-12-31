@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "underground_poi_utm",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::32629" } },
+"features": [
+{ "type": "Feature", "properties": { "name": "Poço Iniciático", "id": 1, "type": "0", "goto": 2 }, "geometry": { "type": "Point", "coordinates": [ 465532.069378828629851, 4294050.940262355841696 ] } },
+{ "type": "Feature", "properties": { "name": "Lago da Cascata", "id": 2, "type": "1", "goto": 3 }, "geometry": { "type": "Point", "coordinates": [ 465593.481944725790527, 4294074.934512007981539 ] } },
+{ "type": "Feature", "properties": { "name": "Gruta do Oriente", "id": 3, "type": "2", "goto": 20 }, "geometry": { "type": "Point", "coordinates": [ 465643.095266719581559, 4294054.105684426613152 ] } }
+]
+}
